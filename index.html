@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeWorks | Java Swing GUI Desktop Applications</title>
+    <meta name="description" content="CodeWorks creates clean and functional Java Swing GUI desktop applications for school projects, programming activities, and beginner-friendly systems.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo" aria-label="CodeWorks home">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span>CodeWorks</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow">Java Swing GUI service for students</p>
+                <h1>
+                    <span>Java Swing GUI</span>
+                    <span>Desktop</span>
+                    <span>Applications</span>
+                </h1>
+                <p class="hero-subtitle">
+                    I create simple, clean, and functional Java Swing GUI desktop applications for school projects and programming activities.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Message Me</a>
+                    <a href="#services" class="btn btn-secondary">View Services</a>
+                </div>
+            </div>
+            <a href="#services" class="scroll-cue" aria-label="Scroll to services">Scroll</a>
+        </section>
+
+        <!-- Services section -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">What I can build</p>
+                    <h2>Services for school projects and activities</h2>
+                    <p>Pick a ready idea or send a custom request for a Java Swing desktop application.</p>
+                </div>
+
+                <div class="card-grid services-grid">
+                    <article class="service-card">
+                        <span class="card-icon">🔐</span>
+                        <h3>Login System</h3>
+                        <p>A clean login form with username, password, validation, and simple account flow.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="card-icon">🧮</span>
+                        <h3>Calculator App</h3>
+                        <p>A functional calculator GUI for basic operations with a neat desktop layout.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="card-icon">🎓</span>
+                        <h3>Student Information System</h3>
+                        <p>A simple system for student records, forms, tables, and organized information.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="card-icon">💻</span>
+                        <h3>Simple Desktop Application</h3>
+                        <p>Custom Java Swing applications designed for programming tasks and school needs.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="card-icon">🎨</span>
+                        <h3>Java Swing GUI Design</h3>
+                        <p>Clean windows, buttons, forms, panels, and layouts that are easy to understand.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="card-icon">📦</span>
+                        <h3>Clean Source Code</h3>
+                        <p>Readable Java code with clear structure, simple naming, and source code included.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="section split-section" id="about">
+            <div class="container split-layout">
+                <div class="about-copy">
+                    <p class="section-kicker">About CodeWorks</p>
+                    <h2>Simple Java Swing apps made easier to understand</h2>
+                    <p>
+                        CodeWorks helps students and beginners create simple Java Swing desktop applications with clean GUI design and understandable source code. Each project is built to be functional, organized, and suitable for school projects, programming activities, and basic system demonstrations.
+                    </p>
+                </div>
+
+                <div class="code-preview" aria-label="Java Swing code preview">
+                    <div class="window-bar">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <pre><code>JFrame app = new JFrame("CodeWorks");
+JButton button = new JButton("Submit");
+
+app.add(button);
+app.setSize(420, 320);
+app.setVisible(true);</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why choose section -->
+        <section class="section" id="why">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Why choose CodeWorks</p>
+                    <h2>Built for clear project presentation</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span>✓</span>
+                        <p>Clean GUI design</p>
+                    </div>
+                    <div class="feature-item">
+                        <span>✓</span>
+                        <p>Beginner-friendly code</p>
+                    </div>
+                    <div class="feature-item">
+                        <span>✓</span>
+                        <p>Source code included</p>
+                    </div>
+                    <div class="feature-item">
+                        <span>✓</span>
+                        <p>Good for school projects</p>
+                    </div>
+                    <div class="feature-item">
+                        <span>✓</span>
+                        <p>Simple and functional desktop apps</p>
+                    </div>
+                    <div class="feature-item">
+                        <span>✓</span>
+                        <p>Custom requests accepted</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample projects section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Sample projects</p>
+                    <h2>Project ideas you can request</h2>
+                    <p>These examples are common Java Swing desktop applications for activities and requirements.</p>
+                </div>
+
+                <div class="card-grid projects-grid">
+                    <article class="project-card">
+                        <div class="project-topline">
+                            <span>01</span>
+                            <p>Java Swing</p>
+                        </div>
+                        <h3>Login System GUI</h3>
+                        <p>A simple login interface with validation, user-friendly messages, and clean form styling.</p>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-topline">
+                            <span>02</span>
+                            <p>Java Swing</p>
+                        </div>
+                        <h3>Student Management System</h3>
+                        <p>A desktop system for adding, viewing, updating, and organizing student information.</p>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-topline">
+                            <span>03</span>
+                            <p>Java Swing</p>
+                        </div>
+                        <h3>Simple Ordering System</h3>
+                        <p>A basic ordering app with item selection, totals, buttons, and an easy-to-use layout.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="section contact-section" id="contact">
+            <div class="container contact-layout">
+                <div>
+                    <p class="section-kicker">Contact</p>
+                    <h2>Send a message for inquiries or custom Java Swing GUI projects.</h2>
+                    <p class="contact-text">
+                        Tell me what kind of desktop app you need, the required features, and your deadline.
+                    </p>
+                </div>
+
+                <div class="contact-panel">
+                    <a href="https://www.facebook.com/CodeWorksJava" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span>📘</span>
+                        <div>
+                            <strong>Facebook Page</strong>
+                            <p>CodeWorks</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.fiverr.com/s/0b4PmAa" target="_blank" rel="noopener" class="contact-link">
+                        <span>⭐</span>
+                        <div>
+                            <strong>Fiverr Gig</strong>
+                            <p>View my Fiverr gig</p>
+                        </div>
+                    </a>
+
+                    <div class="message-box">
+                        <span>💬</span>
+                        <p>Send a message for inquiries or custom Java Swing GUI projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 CodeWorks. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
